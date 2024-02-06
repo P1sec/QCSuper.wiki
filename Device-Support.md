@@ -15,3 +15,4 @@
 Not supported or not working in previous versions or requires (unattained) rooting / cheat codes:
 * Qcuper dose not work on G620s rooted phone · Issue #92 · P1sec/QCSuper - https://github.com/P1sec/QCSuper/issues/92
 * Not working on Oneplus Nord (avicii) PixeExperience 13+ · Issue #90 · P1sec/QCSuper - https://github.com/P1sec/QCSuper/issues/90
+* [Missing/Malformed packets at Quectel EG25 #84](https://github.com/P1sec/QCSuper/issues/84)
