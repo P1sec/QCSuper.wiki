@@ -1,4 +1,3 @@
-
 # Supported
 
 | Phone         | Network / Technology     | Root needed (or cheat code) |
@@ -7,8 +6,7 @@
 | [Samsung Galaxy S5](https://www.gsmarena.com/samsung_galaxy_s5-6033.php#) |  2G GSM / 3G HSPA / 4G LTE | [Unknown](https://github.com/P1sec/QCSuper/issues/95) |
 | HUAWEI E1750 (USB Modem - 2G/3G) | 2G GSM / 3G UMTS WCDMA | [unknown](https://github.com/P1sec/QCSuper/issues/83) | 
 | ZTE MF190 (USB Modem - 2G/3G) | 2G GSM / 3G UMTS WCDMA | [unknown](https://github.com/P1sec/QCSuper/issues/83) |
-
-
+| Telit LE910C4-NF mPCIe LTE modem | 4G LTE | [no root nor cheatcode needed](https://github.com/P1sec/QCSuper/issues/65) |
 
 # Unsupported
 
